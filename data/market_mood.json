@@ -1,10 +1,20 @@
 {
-  "last_updated": "2026-11-29 23:25:33",
-  "sentiment_score": 0.11,
+  "last_updated": "2026-12-01 07:59:54",
+  "sentiment_score": 0.15,
   "market_status": "RISK-ON (High Demand) \ud83d\udfe2",
   "headlines": [
     {
       "title": "Gold Rate Today, November 28: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities - The Indian Express",
+      "source": "The Indian Express",
+      "score": 0.0
+    },
+    {
+      "title": "Gold, Silver Rate Today Live Updates: Gold poised for third monthly decline as focus shifts to US jobs data - The Times of India",
+      "source": "The Times of India",
+      "score": 0.25
+    },
+    {
+      "title": "Gold Rate Today, December 1: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities - The Indian Express",
       "source": "The Indian Express",
       "score": 0.0
     },
@@ -19,9 +29,19 @@
       "score": 0.5267
     },
     {
-      "title": "Gold, silver prices today, 29 November: Check retail rates of 24K, 22K, 18K gold, 999 silver\u2014Chennai, Mumbai, Bangalore - Livemint",
-      "source": "Livemint",
+      "title": "India gold market update: Gold demand gets festive boost | Post by Kavita Chacko | Insights - World Gold Council",
+      "source": "World Gold Council",
+      "score": 0.6369
+    },
+    {
+      "title": "Gold price in India: Rates on November 30 - FXStreet",
+      "source": "FXStreet",
       "score": 0.0
+    },
+    {
+      "title": "Gold Rate Today, December 1, 2026: Check 24K, 22K City-Wise Gold Prices in India and Why Bullion Is Falling - Jagran Josh",
+      "source": "Jagran Josh",
+      "score": -0.1531
     }
   ]
 }
