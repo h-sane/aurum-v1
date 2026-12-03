@@ -1,32 +1,32 @@
 {
-  "last_updated": "2026-12-02 14:40:22",
-  "sentiment_score": -0.02,
-  "market_status": "NEUTRAL \u26aa",
+  "last_updated": "2026-12-03 19:07:12",
+  "sentiment_score": 0.14,
+  "market_status": "RISK-ON (High Demand) \ud83d\udfe2",
   "headlines": [
     {
-      "title": "Gold Rate Today, December 1: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities - The Indian Express",
+      "title": "Gold Rate Today December 3: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities - BusinessLine",
+      "source": "BusinessLine",
+      "score": 0.0
+    },
+    {
+      "title": "Gold Rate Today, December 2: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities - The Indian Express",
       "source": "The Indian Express",
       "score": 0.0
     },
     {
-      "title": "Gold rate today: 24k, 22k and 18k gold prices fall on december 2 - Mathrubhumi English",
+      "title": "Gold Rate Today December 3 2026: Why Are Prices Rising? Check 24K, 22K And 18K Gold Rates In Top 20 Cities - Jagran Josh",
+      "source": "Jagran Josh",
+      "score": 0.2023
+    },
+    {
+      "title": "EXCLUSIVE: Indian lenders seek RBI relief as gold price slump strains borrowers, sources say - Reuters",
+      "source": "Reuters",
+      "score": 0.4824
+    },
+    {
+      "title": "Gold rate today in India (December 3, 2026): 24K, 22K, 18K gold prices; check city-wise rates - Mathrubhumi English",
       "source": "Mathrubhumi English",
       "score": 0.0
-    },
-    {
-      "title": "Gold, Silver Rate Today Live Updates: Pressure metals under pressure; what lies ahead for silver and gold prices - The Times of India",
-      "source": "The Times of India",
-      "score": -0.7351
-    },
-    {
-      "title": "Gold, silver prices today, 29 November: Check retail rates of 24K, 22K, 18K gold, 999 silver\u2014Chennai, Mumbai, Bangalore - Livemint",
-      "source": "Livemint",
-      "score": 0.0
-    },
-    {
-      "title": "India gold market update: Gold demand gets festive boost | Post by Kavita Chacko | Insights - World Gold Council",
-      "source": "World Gold Council",
-      "score": 0.6369
     }
   ]
 }
