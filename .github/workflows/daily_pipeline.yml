@@ -32,6 +32,7 @@ jobs:
           python main.py
 
       - name: Commit & Push (Activity Log)
+        if: always()
         run: |
           # Configure Git Identity (MUST MATCH YOUR GITHUB ACCOUNT)
           git config --global user.name "h-sane"

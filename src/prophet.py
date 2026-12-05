@@ -44,7 +44,7 @@ def calculate_metrics(df, pred_log):
     sorted_dates = sorted(pred_log.keys())
     
     for date_str in sorted_dates:
-        if date_str in price_map:
+        if date_str in price_map and not pd.isna(price_map[date_str]):
             actual = price_map[date_str]
             pred = pred_log[date_str]
             
@@ -57,7 +57,7 @@ def calculate_metrics(df, pred_log):
             dt_obj = datetime.strptime(date_str, '%Y-%m-%d')
             yest_str = (dt_obj - timedelta(days=1)).strftime('%Y-%m-%d')
             
-            if yest_str in price_map:
+            if yest_str in price_map and not pd.isna(price_map[yest_str]):
                 prev_price = price_map[yest_str]
                 
                 # Did it actually go up?

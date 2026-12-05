@@ -20,7 +20,11 @@ def main():
         else:
             price = price_data
             usd_inr = 84.0
-            
+
+        if price is None:
+            print("❌ No price today. Nothing saved.")
+            sys.exit(1)
+
         print(f"✅ Data Acquired: ₹{price} (10g) | USD: {usd_inr}")
 
     except Exception as e:
@@ -59,6 +63,7 @@ def main():
         
     except Exception as e:
         print(f"❌ Error during Intelligence: {e}")
+        sys.exit(1)
 
 if __name__ == "__main__":
     main()
