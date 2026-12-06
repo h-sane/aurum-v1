@@ -8,8 +8,8 @@
 
 | 💎 Retail (1g) | 🎯 Forecast (1g) | 🏛️ Industry (10g) |
 | :---: | :---: | :---: |
-| **₹12,760** | `₹12,824` | **₹127,600** |
-| 🔺 ₹160 | 🔺 ₹64 | BULLISH 🟢 |
+| **₹12,099** | `₹11,813` | **₹120,990** |
+| 🔺 ₹445 | 🔻 ₹286 | BULLISH 🟢 |
 
 </div>
 
@@ -20,19 +20,19 @@
 
 | Timeline | 💎 Price (1g) | 🏛️ Price (10g) | Change (1g) | Status |
 | :--- | :---: | :---: | :---: | :--- |
-| **Yesterday** | ₹12,600 | ₹126,000 | - | Historical |
-| **Today** | **₹12,760** | **₹127,600** | 🔺 ₹160 | **Actual** |
-| **Tomorrow** | `₹12,824` | `₹128,243` | 🔺 ₹64 | *Forecast* |
+| **Yesterday** | ₹11,654 | ₹116,540 | - | Historical |
+| **Today** | **₹12,099** | **₹120,990** | 🔺 ₹445 | **Actual** |
+| **Tomorrow** | `₹11,813` | `₹118,134` | 🔻 ₹286 | *Forecast* |
 
 ---
 
 ### 🧠 Analyst Verdict (Retail View)
 **🚀 MOMENTUM: Uptrend**
-> "Trend is healthy. Target: ₹13,329."
+> "Trend is healthy. Target: ₹13,385."
 
-* 🔴 **Ceiling:** **₹13,329** (1g)
-* 🟢 **Floor:** **₹11,724** (1g)
-* 📍 **Range:** Price is **64%** of the way to the top.
+* 🔴 **Ceiling:** **₹13,385** (1g)
+* 🟢 **Floor:** **₹11,419** (1g)
+* 📍 **Range:** Price is **34%** of the way to the top.
 
 ---
 
@@ -49,17 +49,17 @@
 
 | Indicator | Status | Meter | Interpretation |
 | :--- | :--- | :--- | :--- |
-| **RSI** | **60.2** | `████████████░░░░░░░░` | Hold |
-| **Sentiment** | **-0.04** | `█████████░░░░░░░░░░░` | Neutral |
+| **RSI** | **52.23** | `██████████░░░░░░░░░░` | Hold |
+| **Sentiment** | **0.03** | `██████████░░░░░░░░░░` | Neutral |
 | **Volatility** | **Stable 🌊** | `------` | Market Energy |
 
 ---
 
 ### 📰 Sentinel Intelligence
 * **Market Mood:** **NEUTRAL ⚪**
-* **The Indian Express:** *"Gold Today Rate, January 5: Check 18, 22 and 24 carat gold prices Chennai, Mumbai, Delhi, Kolkata and other cities - The Indian Express"*
-* **CNBC TV18:** *"Why gold and silver are rising in India amid US-Venezuela tensions - CNBC TV18"*
-* **ts2.tech:** *"Silver price tumbles from record as India’s gold rate drops — experts’ 2026 playbook - ts2.tech"*
+* **BusinessLine:** *"Gold Rate Today December 6: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities - BusinessLine"*
+* **Livemint:** *"Gold price crosses ₹1.30 lakh again despite RBI rate hike: Why bullion prices are rising and what investors should know - Livemint"*
+* **Kotak Neo:** *"Gold Rate Today in India, 07 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo"*
 
 ---
-*Last Updated: 2026-01-05 18:17:42 IST*
+*Last Updated: 2026-12-06 23:41:46 IST*
