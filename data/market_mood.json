@@ -1,37 +1,42 @@
 {
-  "last_updated": "2026-12-08 05:50:59",
-  "sentiment_score": 0.03,
-  "market_status": "NEUTRAL \u26aa",
+  "last_updated": "2026-12-09 02:58:10",
+  "sentiment_score": 0.09,
+  "market_status": "RISK-ON (High Demand) \ud83d\udfe2",
   "headlines": [
     {
-      "title": "Gold Rate Today December 7: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities - BusinessLine",
+      "title": "Gold Rate Today December 8: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities - BusinessLine",
       "source": "BusinessLine",
       "score": 0.0
     },
     {
-      "title": "Gold Rate Today, December 8: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities - The Indian Express",
-      "source": "The Indian Express",
-      "score": 0.0
-    },
-    {
-      "title": "Gold rate today, December 7, 2026 in Delhi, Hyderabad, Chennai, Bengaluru at IBJA, Tanishq, Joyalukkas, Ma - The Economic Times",
-      "source": "The Economic Times",
-      "score": 0.0
-    },
-    {
-      "title": "Gold slips from Rs 1.75 lakh to Rs 1.25 lakh per 10 grams, while silver plunges over 60% from Rs 3.96 lak - The Times of India",
-      "source": "The Times of India",
-      "score": 0.0
-    },
-    {
-      "title": "US Fed Rate Decision On Wednesday: How Will It Impact Gold Prices In India? All You Need To Know - News18",
-      "source": "News18",
-      "score": 0.0
-    },
-    {
-      "title": "Gold, silver prices today, 5 December: Check retail rates of 24K, 22K, 18K gold, 999 fine silver\u2014Chennai, Mumbai, Delhi - Livemint",
+      "title": "US Fed rate decision on December 9: Will gold prices fall in India if the central bank raises interest rates? - Livemint",
       "source": "Livemint",
-      "score": 0.2023
+      "score": 0.4588
+    },
+    {
+      "title": "Gold rate today, December 9: Prices dip across India; Check 24K, 22K rates - Mathrubhumi English",
+      "source": "Mathrubhumi English",
+      "score": 0.0
+    },
+    {
+      "title": "Gold Rate Today in India, 09 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+      "source": "Kotak Neo",
+      "score": 0.0
+    },
+    {
+      "title": "Gold price drop in 2026: Prices fall 31% from January peak in India; should investors buy now or wait for a recovery? - Livemint",
+      "source": "Livemint",
+      "score": -0.2732
+    },
+    {
+      "title": "Gold Rate Today, December 9: Gold Extends Winning Streak After 15-Month Low; Check 24K, 22K Rates in Delhi, Mumbai, Bengaluru and Other Cities - Jagran Josh",
+      "source": "Jagran Josh",
+      "score": 0.4215
+    },
+    {
+      "title": "India Gold price today: FXStreet data show a decline in Gold prices - www.tmgm.com",
+      "source": "www.tmgm.com",
+      "score": 0.0
     }
   ]
 }
