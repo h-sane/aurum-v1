@@ -1,12 +1,27 @@
 {
-  "last_updated": "2026-12-10 07:11:38",
-  "sentiment_score": 0.05,
-  "market_status": "RISK-ON (High Demand) \ud83d\udfe2",
+  "last_updated": "2026-12-11 08:42:19",
+  "sentiment_score": -0.16,
+  "market_status": "FEAR (Low Demand) \ud83d\udd34",
   "headlines": [
     {
-      "title": "Gold Rate Today: Check 18K, 24K, 22K Gold Prices in Mumbai, Delhi, Chennai, Kolkata, Bengaluru On December 10 - NDTV Profit",
-      "source": "NDTV Profit",
-      "score": 0.4404
+      "title": "Gold Rate Today December 10: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities - BusinessLine",
+      "source": "BusinessLine",
+      "score": 0.0
+    },
+    {
+      "title": "Thousands to lose jewellery as gold prices make borrowers default on loans - India Today",
+      "source": "India Today",
+      "score": -0.4019
+    },
+    {
+      "title": "Gold prices face US Fed test tonight: What a 25 or 50 bps rate hike could mean for Indian buyers - Moneycontrol.com",
+      "source": "Moneycontrol.com",
+      "score": 0.0
+    },
+    {
+      "title": "Gold rate today, December 9: Prices dip across India; Check 24K, 22K rates - Mathrubhumi English",
+      "source": "Mathrubhumi English",
+      "score": 0.0
     },
     {
       "title": "Gold price crash puts 5.6 crore families with gold loans at risk; CTI asks RBI to halt auctions of pledge - The Times of India",
@@ -14,24 +29,9 @@
       "score": -0.5859
     },
     {
-      "title": "Gold Rates Today, December 10: Will Gold Rates Fall After Fed Rate Hike? Check 24K, 22K Rates in Mumbai, Bengaluru, Delhi, Chennai And Other Cities - Jagran Josh",
-      "source": "Jagran Josh",
-      "score": 0.0
-    },
-    {
-      "title": "Gold Silver Rate Today Live: Gold prices slip from 3-week high as investors assess Fed rate hike signals - The Times of India",
+      "title": "Gold Silver Rate Today Highlights: Gold prices slip from 3-week high as investors assess Fed rate hike signals - The Times of India",
       "source": "The Times of India",
       "score": 0.0
-    },
-    {
-      "title": "Gold, silver rate today, 10 December after 25 bps Fed rate hike; Can MCX gold, silver hit \u20b91 lakh on FOMC hawkish tone? - Livemint",
-      "source": "Livemint",
-      "score": 0.0
-    },
-    {
-      "title": "US Fed rate decision on December 9: Will gold prices fall in India if the central bank raises interest rates? - Livemint",
-      "source": "Livemint",
-      "score": 0.4588
     }
   ]
 }
