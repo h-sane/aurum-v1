@@ -161,7 +161,7 @@ def run_oracle():
     if yest_str in pred_log:
         pred_yest = pred_log[yest_str]
         actual_today = df['Gold_Price_22k'].iloc[-1]
-        last_error = actual_today - pred_yest
+        last_error = int(actual_today) - int(pred_yest)
 
     # B. Generate Full Scorecard (The New Feature)
     scorecard = calculate_metrics(df, pred_log)
