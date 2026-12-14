@@ -8,8 +8,8 @@
 
 | 💎 Retail (1g) | 🎯 Forecast (1g) | 🏛️ Industry (10g) |
 | :---: | :---: | :---: |
-| **₹12,011** | `₹12,007` | **₹120,110** |
-| 🔺 ₹1 | 🔻 ₹4 | BULLISH 🟢 |
+| **₹11,775** | `₹11,872` | **₹117,750** |
+| 🔻 ₹85 | 🔺 ₹97 | BULLISH 🟢 |
 
 </div>
 
@@ -20,19 +20,19 @@
 
 | Timeline | 💎 Price (1g) | 🏛️ Price (10g) | Change (1g) | Status |
 | :--- | :---: | :---: | :---: | :--- |
-| **Yesterday** | ₹12,010 | ₹120,100 | - | Historical |
-| **Today** | **₹12,011** | **₹120,110** | 🔺 ₹1 | **Actual** |
-| **Tomorrow** | `₹12,007` | `₹120,079` | 🔻 ₹4 | *Forecast* |
+| **Yesterday** | ₹11,860 | ₹118,600 | - | Historical |
+| **Today** | **₹11,775** | **₹117,750** | 🔻 ₹85 | **Actual** |
+| **Tomorrow** | `₹11,872` | `₹118,727` | 🔺 ₹97 | *Forecast* |
 
 ---
 
 ### 🧠 Analyst Verdict (Retail View)
 **🚀 MOMENTUM: Uptrend**
-> "Trend is healthy. Target: ₹13,385."
+> "Trend is healthy. Target: ₹13,158."
 
-* 🔴 **Ceiling:** **₹13,385** (1g)
+* 🔴 **Ceiling:** **₹13,158** (1g)
 * 🟢 **Floor:** **₹11,419** (1g)
-* 📍 **Range:** Price is **30%** of the way to the top.
+* 📍 **Range:** Price is **20%** of the way to the top.
 
 ---
 
@@ -49,17 +49,17 @@
 
 | Indicator | Status | Meter | Interpretation |
 | :--- | :--- | :--- | :--- |
-| **RSI** | **62.02** | `████████████░░░░░░░░` | Hold |
-| **Sentiment** | **0.09** | `███████████░░░░░░░░░` | Neutral |
+| **RSI** | **55.16** | `███████████░░░░░░░░░` | Hold |
+| **Sentiment** | **0.06** | `███████████░░░░░░░░░` | Neutral |
 | **Volatility** | **Stable 🌊** | `------` | Market Energy |
 
 ---
 
 ### 📰 Sentinel Intelligence
 * **Market Mood:** **RISK-ON (High Demand) 🟢**
-* **BusinessLine:** *"Gold Rate Today December 8: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities - BusinessLine"*
-* **Livemint:** *"US Fed rate decision on December 9: Will gold prices fall in India if the central bank raises interest rates? - Livemint"*
-* **Mathrubhumi English:** *"Gold rate today, December 9: Prices dip across India; Check 24K, 22K rates - Mathrubhumi English"*
+* **Jagran Josh:** *"Gold Rate Today, December 14, 2026: 24K Gold Falls To ₹1.29 Lakh Again; Check 24K, 22K, 18K Rates In Mumbai, Chennai, Delhi And Bengaluru - Jagran Josh"*
+* **Kotak Neo:** *"Gold Rate Today in India, 14 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo"*
+* **ascendants.in:** *"Gold Prices Slip 0.7% on December 14; Check 18K, 22K, 24K Gold and Silver Rates in 8 Indian Cities - ascendants.in"*
 
 ---
-*Last Updated: 2026-12-09 02:58:11 IST*
+*Last Updated: 2026-12-14 07:14:37 IST*
