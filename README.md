@@ -2,14 +2,14 @@
 # 🔱 Aurum-V5: Market Command Center
 
 > **"Retail Focus. Industry Context."**
-> *Strategy: 🚀 MOMENTUM: Uptrend*
+> *Strategy: ⚖️ CONSOLIDATION*
 
 <div align="center">
 
 | 💎 Retail (1g) | 🎯 Forecast (1g) | 🏛️ Industry (10g) |
 | :---: | :---: | :---: |
-| **₹11,775** | `₹11,872` | **₹117,750** |
-| 🔻 ₹85 | 🔺 ₹97 | BULLISH 🟢 |
+| **₹11,725** | `₹11,606` | **₹117,250** |
+| 🔻 ₹50 | 🔻 ₹119 | BEARISH 🔴 |
 
 </div>
 
@@ -20,19 +20,19 @@
 
 | Timeline | 💎 Price (1g) | 🏛️ Price (10g) | Change (1g) | Status |
 | :--- | :---: | :---: | :---: | :--- |
-| **Yesterday** | ₹11,860 | ₹118,600 | - | Historical |
-| **Today** | **₹11,775** | **₹117,750** | 🔻 ₹85 | **Actual** |
-| **Tomorrow** | `₹11,872` | `₹118,727` | 🔺 ₹97 | *Forecast* |
+| **Yesterday** | ₹11,775 | ₹117,750 | - | Historical |
+| **Today** | **₹11,725** | **₹117,250** | 🔻 ₹50 | **Actual** |
+| **Tomorrow** | `₹11,606` | `₹116,061` | 🔻 ₹119 | *Forecast* |
 
 ---
 
 ### 🧠 Analyst Verdict (Retail View)
-**🚀 MOMENTUM: Uptrend**
-> "Trend is healthy. Target: ₹13,158."
+**⚖️ CONSOLIDATION**
+> "Market is sideways. Wait for clear direction."
 
-* 🔴 **Ceiling:** **₹13,158** (1g)
+* 🔴 **Ceiling:** **₹13,014** (1g)
 * 🟢 **Floor:** **₹11,419** (1g)
-* 📍 **Range:** Price is **20%** of the way to the top.
+* 📍 **Range:** Price is **19%** of the way to the top.
 
 ---
 
@@ -49,7 +49,7 @@
 
 | Indicator | Status | Meter | Interpretation |
 | :--- | :--- | :--- | :--- |
-| **RSI** | **55.16** | `███████████░░░░░░░░░` | Hold |
+| **RSI** | **48.9** | `█████████░░░░░░░░░░░` | Hold |
 | **Sentiment** | **0.06** | `███████████░░░░░░░░░` | Neutral |
 | **Volatility** | **Stable 🌊** | `------` | Market Energy |
 
@@ -57,9 +57,9 @@
 
 ### 📰 Sentinel Intelligence
 * **Market Mood:** **RISK-ON (High Demand) 🟢**
-* **Jagran Josh:** *"Gold Rate Today, December 14, 2026: 24K Gold Falls To ₹1.29 Lakh Again; Check 24K, 22K, 18K Rates In Mumbai, Chennai, Delhi And Bengaluru - Jagran Josh"*
-* **Kotak Neo:** *"Gold Rate Today in India, 14 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo"*
-* **ascendants.in:** *"Gold Prices Slip 0.7% on December 14; Check 18K, 22K, 24K Gold and Silver Rates in 8 Indian Cities - ascendants.in"*
+* **BusinessLine:** *"Gold Rate Today December 15: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities - BusinessLine"*
+* **Kotak Neo:** *"Gold Rate Today in India, 15 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo"*
+* **The Indian Express:** *"Gold Rate Today, December 15: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities - The Indian Express"*
 
 ---
-*Last Updated: 2026-12-14 07:14:37 IST*
+*Last Updated: 2026-12-15 13:31:28 IST*
