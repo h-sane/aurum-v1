@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-15 13:31:27",
-  "sentiment_score": 0.06,
+  "last_updated": "2026-12-16 08:12:19",
+  "sentiment_score": 0.07,
   "market_status": "RISK-ON (High Demand) \ud83d\udfe2",
   "headlines": [
     {
@@ -9,28 +9,28 @@
       "score": 0.0
     },
     {
-      "title": "Gold Rate Today in India, 15 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+      "title": "Gold Rate Today in India, 16 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
       "source": "Kotak Neo",
       "score": 0.0
     },
     {
-      "title": "Gold Rate Today, December 15: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities - The Indian Express",
-      "source": "The Indian Express",
-      "score": 0.0
-    },
-    {
-      "title": "Gold Rate Today in Bangalore (15 Dec 2026) - Kotak Neo",
+      "title": "Gold Rate Today in Bangalore (16 Dec 2026) - Kotak Neo",
       "source": "Kotak Neo",
       "score": 0.0
     },
     {
-      "title": "Gold Rate Today in Greater Mumbai (15 Dec 2026) - Kotak Neo",
-      "source": "Kotak Neo",
-      "score": 0.3612
+      "title": "Gold Rate Today, December 16: Check 24K, 22K And 18K Gold Prices In Mumbai, Delhi, Bengaluru, Chennai And Hyderabad - NDTV Profit",
+      "source": "NDTV Profit",
+      "score": 0.4404
     },
     {
-      "title": "Gold, silver rates today, 15 Dec: MCX gold near \u20b91.26 lakh, silver below \u20b91.50 lakh; will prices in India rebound? - Livemint",
-      "source": "Livemint",
+      "title": "Gold Rate Today in Tamil Nadu (16 Dec 2026) - Kotak Neo",
+      "source": "Kotak Neo",
+      "score": 0.0
+    },
+    {
+      "title": "Gold Rate Today in Haryana, 16 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+      "source": "Kotak Neo",
       "score": 0.0
     }
   ]

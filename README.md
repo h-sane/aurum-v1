@@ -8,8 +8,8 @@
 
 | 💎 Retail (1g) | 🎯 Forecast (1g) | 🏛️ Industry (10g) |
 | :---: | :---: | :---: |
-| **₹11,725** | `₹11,606` | **₹117,250** |
-| 🔻 ₹50 | 🔻 ₹119 | BEARISH 🔴 |
+| **₹11,710** | `₹11,699` | **₹117,100** |
+| 🔻 ₹15 | 🔻 ₹11 | BEARISH 🔴 |
 
 </div>
 
@@ -20,9 +20,9 @@
 
 | Timeline | 💎 Price (1g) | 🏛️ Price (10g) | Change (1g) | Status |
 | :--- | :---: | :---: | :---: | :--- |
-| **Yesterday** | ₹11,775 | ₹117,750 | - | Historical |
-| **Today** | **₹11,725** | **₹117,250** | 🔻 ₹50 | **Actual** |
-| **Tomorrow** | `₹11,606` | `₹116,061` | 🔻 ₹119 | *Forecast* |
+| **Yesterday** | ₹11,725 | ₹117,250 | - | Historical |
+| **Today** | **₹11,710** | **₹117,100** | 🔻 ₹15 | **Actual** |
+| **Tomorrow** | `₹11,699` | `₹116,998` | 🔻 ₹11 | *Forecast* |
 
 ---
 
@@ -30,9 +30,9 @@
 **⚖️ CONSOLIDATION**
 > "Market is sideways. Wait for clear direction."
 
-* 🔴 **Ceiling:** **₹13,014** (1g)
+* 🔴 **Ceiling:** **₹12,815** (1g)
 * 🟢 **Floor:** **₹11,419** (1g)
-* 📍 **Range:** Price is **19%** of the way to the top.
+* 📍 **Range:** Price is **20%** of the way to the top.
 
 ---
 
@@ -49,8 +49,8 @@
 
 | Indicator | Status | Meter | Interpretation |
 | :--- | :--- | :--- | :--- |
-| **RSI** | **48.9** | `█████████░░░░░░░░░░░` | Hold |
-| **Sentiment** | **0.06** | `███████████░░░░░░░░░` | Neutral |
+| **RSI** | **49.76** | `█████████░░░░░░░░░░░` | Hold |
+| **Sentiment** | **0.07** | `███████████░░░░░░░░░` | Neutral |
 | **Volatility** | **Stable 🌊** | `------` | Market Energy |
 
 ---
@@ -58,8 +58,8 @@
 ### 📰 Sentinel Intelligence
 * **Market Mood:** **RISK-ON (High Demand) 🟢**
 * **BusinessLine:** *"Gold Rate Today December 15: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities - BusinessLine"*
-* **Kotak Neo:** *"Gold Rate Today in India, 15 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo"*
-* **The Indian Express:** *"Gold Rate Today, December 15: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities - The Indian Express"*
+* **Kotak Neo:** *"Gold Rate Today in India, 16 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo"*
+* **Kotak Neo:** *"Gold Rate Today in Bangalore (16 Dec 2026) - Kotak Neo"*
 
 ---
-*Last Updated: 2026-12-15 13:31:28 IST*
+*Last Updated: 2026-12-16 08:12:20 IST*
