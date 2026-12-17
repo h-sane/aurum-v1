@@ -8,8 +8,8 @@
 
 | 💎 Retail (1g) | 🎯 Forecast (1g) | 🏛️ Industry (10g) |
 | :---: | :---: | :---: |
-| **₹11,710** | `₹11,699` | **₹117,100** |
-| 🔻 ₹15 | 🔻 ₹11 | BEARISH 🔴 |
+| **₹11,700** | `₹11,780` | **₹117,000** |
+| 🔻 ₹10 | 🔺 ₹80 | BEARISH 🔴 |
 
 </div>
 
@@ -20,9 +20,9 @@
 
 | Timeline | 💎 Price (1g) | 🏛️ Price (10g) | Change (1g) | Status |
 | :--- | :---: | :---: | :---: | :--- |
-| **Yesterday** | ₹11,725 | ₹117,250 | - | Historical |
-| **Today** | **₹11,710** | **₹117,100** | 🔻 ₹15 | **Actual** |
-| **Tomorrow** | `₹11,699` | `₹116,998` | 🔻 ₹11 | *Forecast* |
+| **Yesterday** | ₹11,710 | ₹117,100 | - | Historical |
+| **Today** | **₹11,700** | **₹117,000** | 🔻 ₹10 | **Actual** |
+| **Tomorrow** | `₹11,780` | `₹117,807` | 🔺 ₹80 | *Forecast* |
 
 ---
 
@@ -30,9 +30,9 @@
 **⚖️ CONSOLIDATION**
 > "Market is sideways. Wait for clear direction."
 
-* 🔴 **Ceiling:** **₹12,815** (1g)
+* 🔴 **Ceiling:** **₹12,695** (1g)
 * 🟢 **Floor:** **₹11,419** (1g)
-* 📍 **Range:** Price is **20%** of the way to the top.
+* 📍 **Range:** Price is **22%** of the way to the top.
 
 ---
 
@@ -49,17 +49,17 @@
 
 | Indicator | Status | Meter | Interpretation |
 | :--- | :--- | :--- | :--- |
-| **RSI** | **49.76** | `█████████░░░░░░░░░░░` | Hold |
-| **Sentiment** | **0.07** | `███████████░░░░░░░░░` | Neutral |
+| **RSI** | **53.97** | `██████████░░░░░░░░░░` | Hold |
+| **Sentiment** | **-0.01** | `█████████░░░░░░░░░░░` | Neutral |
 | **Volatility** | **Stable 🌊** | `------` | Market Energy |
 
 ---
 
 ### 📰 Sentinel Intelligence
-* **Market Mood:** **RISK-ON (High Demand) 🟢**
-* **BusinessLine:** *"Gold Rate Today December 15: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities - BusinessLine"*
-* **Kotak Neo:** *"Gold Rate Today in India, 16 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo"*
-* **Kotak Neo:** *"Gold Rate Today in Bangalore (16 Dec 2026) - Kotak Neo"*
+* **Market Mood:** **NEUTRAL ⚪**
+* **BusinessLine:** *"Gold Rate Today December 17: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities - BusinessLine"*
+* **Livemint:** *"Gold rate today in Dubai in Indian Rupees and price difference from Indian rates: Is it cheaper to buy in UAE? - Livemint"*
+* **Kotak Neo:** *"Gold Rate Today in India, 17 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo"*
 
 ---
-*Last Updated: 2026-12-16 08:12:20 IST*
+*Last Updated: 2026-12-17 21:34:45 IST*
