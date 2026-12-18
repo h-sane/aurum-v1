@@ -1,42 +1,47 @@
 {
-  "last_updated": "2026-12-17 21:34:44",
-  "sentiment_score": -0.01,
-  "market_status": "NEUTRAL \u26aa",
+  "last_updated": "2026-12-18 21:22:21",
+  "sentiment_score": 0.06,
+  "market_status": "RISK-ON (High Demand) \ud83d\udfe2",
   "headlines": [
+    {
+      "title": "Gold, Silver Rates Today, December 18, Highlights: Check 24k, 22k, 18k Rates In Delhi, Varanasi, Hyderabad, Chennai, Thrissur - NDTV Profit",
+      "source": "NDTV Profit",
+      "score": 0.4404
+    },
     {
       "title": "Gold Rate Today December 17: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities - BusinessLine",
       "source": "BusinessLine",
       "score": 0.0
     },
     {
-      "title": "Gold rate today in Dubai in Indian Rupees and price difference from Indian rates: Is it cheaper to buy in UAE? - Livemint",
-      "source": "Livemint",
-      "score": 0.0
-    },
-    {
-      "title": "Gold Rate Today in India, 17 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-      "source": "Kotak Neo",
-      "score": 0.0
-    },
-    {
-      "title": "India gold market update: Price dip draws buyers | Post by Kavita Chacko | Insights - World Gold Council",
-      "source": "World Gold Council",
-      "score": 0.0
-    },
-    {
-      "title": "Gold Rate Today, December 16: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities - The Indian Express",
+      "title": "Gold Rate Today, December 18: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities - The Indian Express",
       "source": "The Indian Express",
       "score": 0.0
     },
     {
-      "title": "Gold Rate Today in Punjab, 17 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-      "source": "Kotak Neo",
+      "title": "Gold price in India: Rates on December 18 - FXStreet",
+      "source": "FXStreet",
       "score": 0.0
     },
     {
-      "title": "Gold prices today, 17 Dec: Check retail rates of 24K, 22K gold in Bengal\u2014How much you pay in Kolkata, Howrah, Hubballi - Livemint",
+      "title": "Gold price today \u20b955,000 below record high; can MCX gold rate in India reclaim \u20b91.50 lakh or fall down to \u20b91 lakh? - Livemint",
       "source": "Livemint",
-      "score": -0.1027
+      "score": 0.0
+    },
+    {
+      "title": "Gold rate today (December 18, 2026): Check 24k, 22k, 20k and 18k gold jewellery prices from Malabar Gold & - The Economic Times",
+      "source": "The Economic Times",
+      "score": 0.0
+    },
+    {
+      "title": "Gold, silver prices today: MCX gold rate in India at \u20b91.26 lakh, silver near \u20b91.49 lakh | Is it a right time to buy? - Livemint",
+      "source": "Livemint",
+      "score": 0.0
+    },
+    {
+      "title": "Gold rate today in Dubai in Indian Rupees and price difference from Indian rates: Is it cheaper to buy in UAE? - Livemint",
+      "source": "Livemint",
+      "score": 0.0
     }
   ]
 }
