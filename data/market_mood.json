@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19 20:39:26",
+  "last_updated": "2026-12-20 20:50:39",
   "sentiment_score": 0.07,
   "market_status": "RISK-ON (High Demand) \ud83d\udfe2",
   "headlines": [
@@ -9,33 +9,38 @@
       "score": 0.0
     },
     {
-      "title": "Gold Rate Today December 17: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities - BusinessLine",
+      "title": "Gold Rate Today December 20: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities - BusinessLine",
       "source": "BusinessLine",
       "score": 0.0
     },
     {
-      "title": "Gold Rate Today: Check 24K, 22K And 18K Gold Prices In Mumbai, Bengaluru, Chennai, Hyderabad, Kochi & More - NDTV Profit",
+      "title": "Gold, Silver Rates Today December 20 Highlights: Where Are Precious Metals Cheapest Today? Check City Wise Rates In Delhi, Kochi, Hyderabad, Chennai - NDTV Profit",
       "source": "NDTV Profit",
-      "score": 0.4902
+      "score": 0.8658
+    },
+    {
+      "title": "Gold price today \u20b955,000 below record high; can MCX gold rate in India reclaim \u20b91.50 lakh or fall down to \u20b91 lakh? - Livemint",
+      "source": "Livemint",
+      "score": 0.0
+    },
+    {
+      "title": "Gold rate today: 24k, 22k, 18k gold and silver prices on December 19, 2026 - Mathrubhumi English",
+      "source": "Mathrubhumi English",
+      "score": 0.0
+    },
+    {
+      "title": "Gold Rate Today, December 18: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities - The Indian Express",
+      "source": "The Indian Express",
+      "score": 0.0
+    },
+    {
+      "title": "Google Trends: \u2018Gold rate today\u2019 tops 2026 searches, but returns disappoint investors - The Financial Express",
+      "source": "The Financial Express",
+      "score": -0.34
     },
     {
       "title": "India gold market update: Price dip draws buyers | Post by Kavita Chacko | Insights - World Gold Council",
       "source": "World Gold Council",
-      "score": 0.0
-    },
-    {
-      "title": "Gold rate today in Dubai in Indian Rupees and price difference from Indian rates: Is it cheaper to buy in UAE? - Livemint",
-      "source": "Livemint",
-      "score": 0.0
-    },
-    {
-      "title": "Gold, silver prices today: MCX gold rate in India at \u20b91.26 lakh, silver near \u20b91.49 lakh | Is it a right time to buy? - Livemint",
-      "source": "Livemint",
-      "score": 0.0
-    },
-    {
-      "title": "Gold falls 4.49% to Rs 1.21 lakh, silver plunges 6.6% in a single day to Rs 1.47 lakh; wedding shoppers g - The Times of India",
-      "source": "The Times of India",
       "score": 0.0
     }
   ]

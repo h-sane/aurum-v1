@@ -8,8 +8,8 @@
 
 | 💎 Retail (1g) | 🎯 Forecast (1g) | 🏛️ Industry (10g) |
 | :---: | :---: | :---: |
-| **₹11,685** | `₹11,646` | **₹116,850** |
-| 🔺 ₹10 | 🔻 ₹39 | BEARISH 🔴 |
+| **₹11,685** | `₹11,689` | **₹116,850** |
+| ➖ ₹0 | 🔺 ₹4 | BEARISH 🔴 |
 
 </div>
 
@@ -20,9 +20,9 @@
 
 | Timeline | 💎 Price (1g) | 🏛️ Price (10g) | Change (1g) | Status |
 | :--- | :---: | :---: | :---: | :--- |
-| **Yesterday** | ₹11,675 | ₹116,750 | - | Historical |
-| **Today** | **₹11,685** | **₹116,850** | 🔺 ₹10 | **Actual** |
-| **Tomorrow** | `₹11,646` | `₹116,460` | 🔻 ₹39 | *Forecast* |
+| **Yesterday** | ₹11,685 | ₹116,850 | - | Historical |
+| **Today** | **₹11,685** | **₹116,850** | ➖ ₹0 | **Actual** |
+| **Tomorrow** | `₹11,689` | `₹116,892` | 🔺 ₹4 | *Forecast* |
 
 ---
 
@@ -30,9 +30,9 @@
 **⚖️ CONSOLIDATION**
 > "Market is sideways. Wait for clear direction."
 
-* 🔴 **Ceiling:** **₹12,615** (1g)
+* 🔴 **Ceiling:** **₹12,539** (1g)
 * 🟢 **Floor:** **₹11,419** (1g)
-* 📍 **Range:** Price is **22%** of the way to the top.
+* 📍 **Range:** Price is **23%** of the way to the top.
 
 ---
 
@@ -49,7 +49,7 @@
 
 | Indicator | Status | Meter | Interpretation |
 | :--- | :--- | :--- | :--- |
-| **RSI** | **42.81** | `████████░░░░░░░░░░░░` | Hold |
+| **RSI** | **51.18** | `██████████░░░░░░░░░░` | Hold |
 | **Sentiment** | **0.07** | `███████████░░░░░░░░░` | Neutral |
 | **Volatility** | **Stable 🌊** | `------` | Market Energy |
 
@@ -58,8 +58,8 @@
 ### 📰 Sentinel Intelligence
 * **Market Mood:** **RISK-ON (High Demand) 🟢**
 * **The Indian Express:** *"Gold Rate Today, December 19: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities - The Indian Express"*
-* **BusinessLine:** *"Gold Rate Today December 17: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities - BusinessLine"*
-* **NDTV Profit:** *"Gold Rate Today: Check 24K, 22K And 18K Gold Prices In Mumbai, Bengaluru, Chennai, Hyderabad, Kochi & More - NDTV Profit"*
+* **BusinessLine:** *"Gold Rate Today December 20: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities - BusinessLine"*
+* **NDTV Profit:** *"Gold, Silver Rates Today December 20 Highlights: Where Are Precious Metals Cheapest Today? Check City Wise Rates In Delhi, Kochi, Hyderabad, Chennai - NDTV Profit"*
 
 ---
-*Last Updated: 2026-12-19 20:39:26 IST*
+*Last Updated: 2026-12-20 20:50:40 IST*
