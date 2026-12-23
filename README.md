@@ -8,8 +8,8 @@
 
 | 💎 Retail (1g) | 🎯 Forecast (1g) | 🏛️ Industry (10g) |
 | :---: | :---: | :---: |
-| **₹11,540** | `₹11,773` | **₹115,400** |
-| 🔻 ₹104 | 🔺 ₹233 | BEARISH 🔴 |
+| **₹11,560** | `₹11,694` | **₹115,600** |
+| 🔺 ₹20 | 🔺 ₹134 | BEARISH 🔴 |
 
 </div>
 
@@ -20,9 +20,9 @@
 
 | Timeline | 💎 Price (1g) | 🏛️ Price (10g) | Change (1g) | Status |
 | :--- | :---: | :---: | :---: | :--- |
-| **Yesterday** | ₹11,644 | ₹116,440 | - | Historical |
-| **Today** | **₹11,540** | **₹115,400** | 🔻 ₹104 | **Actual** |
-| **Tomorrow** | `₹11,773` | `₹117,735` | 🔺 ₹233 | *Forecast* |
+| **Yesterday** | ₹11,540 | ₹115,400 | - | Historical |
+| **Today** | **₹11,560** | **₹115,600** | 🔺 ₹20 | **Actual** |
+| **Tomorrow** | `₹11,694` | `₹116,943` | 🔺 ₹134 | *Forecast* |
 
 ---
 
@@ -32,7 +32,7 @@
 
 * 🔴 **Ceiling:** **₹12,099** (1g)
 * 🟢 **Floor:** **₹11,419** (1g)
-* 📍 **Range:** Price is **17%** of the way to the top.
+* 📍 **Range:** Price is **20%** of the way to the top.
 
 ---
 
@@ -49,17 +49,17 @@
 
 | Indicator | Status | Meter | Interpretation |
 | :--- | :--- | :--- | :--- |
-| **RSI** | **24.46** | `████░░░░░░░░░░░░░░░░` | Buy |
-| **Sentiment** | **0.04** | `██████████░░░░░░░░░░` | Neutral |
+| **RSI** | **25.99** | `█████░░░░░░░░░░░░░░░` | Buy |
+| **Sentiment** | **0.12** | `████████████░░░░░░░░` | Greed |
 | **Volatility** | **High ⚡** | `------` | Market Energy |
 
 ---
 
 ### 📰 Sentinel Intelligence
-* **Market Mood:** **NEUTRAL ⚪**
-* **BusinessLine:** *"Gold Rate Today December 22: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities - BusinessLine"*
+* **Market Mood:** **RISK-ON (High Demand) 🟢**
+* **NDTV Profit:** *"Gold Rate Today, December 23: Check 24K, 18K, 22K Gold Prices In Mumbai, Hyderabad, Chennai, Bengaluru, Kochi And Other Indian Cities - NDTV Profit"*
+* **BusinessLine:** *"Gold Rate Today December 23: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities - BusinessLine"*
 * **Upstox:** *"Gold price dip sparks buying spree in India: 3 surprising takeaways from the WGC report - Upstox"*
-* **Kotak Neo:** *"Gold Rate Today in India, 22 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo"*
 
 ---
-*Last Updated: 2026-12-22 22:34:36 IST*
+*Last Updated: 2026-12-23 22:21:35 IST*

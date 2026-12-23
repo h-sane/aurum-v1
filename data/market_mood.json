@@ -1,10 +1,15 @@
 {
-  "last_updated": "2026-12-22 22:34:35",
-  "sentiment_score": 0.04,
-  "market_status": "NEUTRAL \u26aa",
+  "last_updated": "2026-12-23 22:21:34",
+  "sentiment_score": 0.12,
+  "market_status": "RISK-ON (High Demand) \ud83d\udfe2",
   "headlines": [
     {
-      "title": "Gold Rate Today December 22: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities - BusinessLine",
+      "title": "Gold Rate Today, December 23: Check 24K, 18K, 22K Gold Prices In Mumbai, Hyderabad, Chennai, Bengaluru, Kochi And Other Indian Cities - NDTV Profit",
+      "source": "NDTV Profit",
+      "score": 0.4404
+    },
+    {
+      "title": "Gold Rate Today December 23: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities - BusinessLine",
       "source": "BusinessLine",
       "score": 0.0
     },
@@ -14,34 +19,19 @@
       "score": 0.2732
     },
     {
-      "title": "Gold Rate Today in India, 22 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-      "source": "Kotak Neo",
+      "title": "Gold prices in India hikes for 24 and 22 carat on Dec 22, 2026 - KalingaTV",
+      "source": "KalingaTV",
+      "score": 0.0
+    },
+    {
+      "title": "Gold Rate Today December 22: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities - BusinessLine",
+      "source": "BusinessLine",
       "score": 0.0
     },
     {
       "title": "India gold market update: Price dip draws buyers | Post by Kavita Chacko | Insights - World Gold Council",
       "source": "World Gold Council",
       "score": 0.0
-    },
-    {
-      "title": "How falling gold prices could revive India's jewellery sales after months of weak demand - Livemint",
-      "source": "Livemint",
-      "score": -0.3818
-    },
-    {
-      "title": "Gold Rate Today in Maharajganj (22 Dec 2026) - Kotak Neo",
-      "source": "Kotak Neo",
-      "score": 0.0
-    },
-    {
-      "title": "Gold Rate Today December 21: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities - BusinessLine",
-      "source": "BusinessLine",
-      "score": 0.0
-    },
-    {
-      "title": "Gold Rate Today, December 22: Check Gold Prices In Bengaluru, Chennai, Vizag; City-Wise Rates In Karnataka, Tamil Nadu, Andhra & Kerala - NDTV Profit",
-      "source": "NDTV Profit",
-      "score": 0.4404
     }
   ]
 }

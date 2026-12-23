@@ -1,24 +1,23 @@
 {
-  "generated_at": "2026-12-22 22:34:35",
-  "current_price": 115400,
-  "current_price_1g": 11540,
-  "yesterday_price": 116440,
-  "forecast_price": 117735,
-  "forecast_price_1g": 11773,
-  "accuracy_last_error": -1492,
+  "generated_at": "2026-12-23 22:21:34",
+  "current_price": 115600,
+  "current_price_1g": 11560,
+  "yesterday_price": 115400,
+  "forecast_price": 116943,
+  "forecast_price_1g": 11694,
+  "accuracy_last_error": -1098,
   "scorecard": {
-    "mae": 681,
-    "rmse": 1054,
-    "mape": 0.58,
-    "win_rate": 55.6,
-    "samples": 18
+    "mae": 758,
+    "rmse": 1137,
+    "mape": 0.65,
+    "win_rate": 57.9,
+    "samples": 19
   },
   "volatility_status": "High \u26a1",
   "trend_signal": "BEARISH \ud83d\udd34",
-  "rsi": 24.46,
+  "rsi": 25.99,
   "history": {
     "dates": [
-      "2026-11-19",
       "2026-11-20",
       "2026-11-21",
       "2026-11-22",
@@ -47,10 +46,10 @@
       "2026-12-19",
       "2026-12-20",
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23"
     ],
     "prices": [
-      119790,
       115100,
       114650,
       114650,
@@ -79,7 +78,8 @@
       116850,
       116850,
       116440,
-      115400
+      115400,
+      115600
     ]
   }
 }
