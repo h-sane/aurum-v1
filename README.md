@@ -8,8 +8,8 @@
 
 | 💎 Retail (1g) | 🎯 Forecast (1g) | 🏛️ Industry (10g) |
 | :---: | :---: | :---: |
-| **₹11,560** | `₹11,694` | **₹115,600** |
-| 🔺 ₹20 | 🔺 ₹134 | BEARISH 🔴 |
+| **₹11,640** | `₹11,751` | **₹116,400** |
+| 🔺 ₹80 | 🔺 ₹111 | BEARISH 🔴 |
 
 </div>
 
@@ -20,9 +20,9 @@
 
 | Timeline | 💎 Price (1g) | 🏛️ Price (10g) | Change (1g) | Status |
 | :--- | :---: | :---: | :---: | :--- |
-| **Yesterday** | ₹11,540 | ₹115,400 | - | Historical |
-| **Today** | **₹11,560** | **₹115,600** | 🔺 ₹20 | **Actual** |
-| **Tomorrow** | `₹11,694` | `₹116,943` | 🔺 ₹134 | *Forecast* |
+| **Yesterday** | ₹11,560 | ₹115,600 | - | Historical |
+| **Today** | **₹11,640** | **₹116,400** | 🔺 ₹80 | **Actual** |
+| **Tomorrow** | `₹11,751` | `₹117,516` | 🔺 ₹111 | *Forecast* |
 
 ---
 
@@ -32,7 +32,7 @@
 
 * 🔴 **Ceiling:** **₹12,099** (1g)
 * 🟢 **Floor:** **₹11,419** (1g)
-* 📍 **Range:** Price is **20%** of the way to the top.
+* 📍 **Range:** Price is **32%** of the way to the top.
 
 ---
 
@@ -49,17 +49,17 @@
 
 | Indicator | Status | Meter | Interpretation |
 | :--- | :--- | :--- | :--- |
-| **RSI** | **25.99** | `█████░░░░░░░░░░░░░░░` | Buy |
-| **Sentiment** | **0.12** | `████████████░░░░░░░░` | Greed |
-| **Volatility** | **High ⚡** | `------` | Market Energy |
+| **RSI** | **30.85** | `██████░░░░░░░░░░░░░░` | Hold |
+| **Sentiment** | **0.07** | `███████████░░░░░░░░░` | Neutral |
+| **Volatility** | **Stable 🌊** | `------` | Market Energy |
 
 ---
 
 ### 📰 Sentinel Intelligence
 * **Market Mood:** **RISK-ON (High Demand) 🟢**
 * **NDTV Profit:** *"Gold Rate Today, December 23: Check 24K, 18K, 22K Gold Prices In Mumbai, Hyderabad, Chennai, Bengaluru, Kochi And Other Indian Cities - NDTV Profit"*
-* **BusinessLine:** *"Gold Rate Today December 23: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities - BusinessLine"*
-* **Upstox:** *"Gold price dip sparks buying spree in India: 3 surprising takeaways from the WGC report - Upstox"*
+* **Kotak Neo:** *"Gold Rate Today in Agartala (24 Dec 2026) - Kotak Neo"*
+* **Livemint:** *"Gold price in Bangalore today, 22 December Tuesday: Check latest 24K, 22K and 18K gold rates in Silicon Valley of India - Livemint"*
 
 ---
-*Last Updated: 2026-12-23 22:21:35 IST*
+*Last Updated: 2026-12-24 22:17:09 IST*

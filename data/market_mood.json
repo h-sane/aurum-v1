@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-23 22:21:34",
-  "sentiment_score": 0.12,
+  "last_updated": "2026-12-24 22:17:08",
+  "sentiment_score": 0.07,
   "market_status": "RISK-ON (High Demand) \ud83d\udfe2",
   "headlines": [
     {
@@ -9,28 +9,28 @@
       "score": 0.4404
     },
     {
-      "title": "Gold Rate Today December 23: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities - BusinessLine",
-      "source": "BusinessLine",
+      "title": "Gold Rate Today in Agartala (24 Dec 2026) - Kotak Neo",
+      "source": "Kotak Neo",
       "score": 0.0
     },
     {
-      "title": "Gold price dip sparks buying spree in India: 3 surprising takeaways from the WGC report - Upstox",
-      "source": "Upstox",
-      "score": 0.2732
-    },
-    {
-      "title": "Gold prices in India hikes for 24 and 22 carat on Dec 22, 2026 - KalingaTV",
-      "source": "KalingaTV",
+      "title": "Gold price in Bangalore today, 22 December Tuesday: Check latest 24K, 22K and 18K gold rates in Silicon Valley of India - Livemint",
+      "source": "Livemint",
       "score": 0.0
     },
     {
-      "title": "Gold Rate Today December 22: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities - BusinessLine",
-      "source": "BusinessLine",
+      "title": "Gold price in India: Rates on December 22 - FXStreet",
+      "source": "FXStreet",
       "score": 0.0
     },
     {
       "title": "India gold market update: Price dip draws buyers | Post by Kavita Chacko | Insights - World Gold Council",
       "source": "World Gold Council",
+      "score": 0.0
+    },
+    {
+      "title": "Gold Rate Today in India, December 23, 2026: Gold Gets Cheaper by \u20b91,420 This Month; Check 18K, 22K, 24K Rates In Kerala, Chennai, Mumbai, Delhi, Bengaluru And Other Cities - Jagran Josh",
+      "source": "Jagran Josh",
       "score": 0.0
     }
   ]
