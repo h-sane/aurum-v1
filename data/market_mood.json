@@ -1,26 +1,26 @@
 {
-  "last_updated": "2026-12-24 22:17:08",
-  "sentiment_score": 0.07,
+  "last_updated": "2026-12-25 22:15:10",
+  "sentiment_score": 0.06,
   "market_status": "RISK-ON (High Demand) \ud83d\udfe2",
   "headlines": [
     {
-      "title": "Gold Rate Today, December 23: Check 24K, 18K, 22K Gold Prices In Mumbai, Hyderabad, Chennai, Bengaluru, Kochi And Other Indian Cities - NDTV Profit",
-      "source": "NDTV Profit",
-      "score": 0.4404
-    },
-    {
-      "title": "Gold Rate Today in Agartala (24 Dec 2026) - Kotak Neo",
-      "source": "Kotak Neo",
+      "title": "Gold Rate Today December 24: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities - BusinessLine",
+      "source": "BusinessLine",
       "score": 0.0
     },
     {
-      "title": "Gold price in Bangalore today, 22 December Tuesday: Check latest 24K, 22K and 18K gold rates in Silicon Valley of India - Livemint",
+      "title": "Gold, silver prices | AI bubble burst: Where are MCX gold, silver rates in India headed in 2027? Experts' views, targets - Livemint",
       "source": "Livemint",
       "score": 0.0
     },
     {
-      "title": "Gold price in India: Rates on December 22 - FXStreet",
-      "source": "FXStreet",
+      "title": "Gold, silver prices today 25 December, Friday: 24K, 22K gold rates, 999 silver in Delhi, Mumbai, Kolkata on Christmas - Livemint",
+      "source": "Livemint",
+      "score": 0.0
+    },
+    {
+      "title": "Gold Rate Today in Maharajganj (25 Dec 2026) - Kotak Neo",
+      "source": "Kotak Neo",
       "score": 0.0
     },
     {
@@ -29,9 +29,19 @@
       "score": 0.0
     },
     {
-      "title": "Gold Rate Today in India, December 23, 2026: Gold Gets Cheaper by \u20b91,420 This Month; Check 18K, 22K, 24K Rates In Kerala, Chennai, Mumbai, Delhi, Bengaluru And Other Cities - Jagran Josh",
-      "source": "Jagran Josh",
+      "title": "Gold price in India: Rates on December 22 - FXStreet",
+      "source": "FXStreet",
       "score": 0.0
+    },
+    {
+      "title": "Gold Rate Today, December 23: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities - The Indian Express",
+      "source": "The Indian Express",
+      "score": 0.0
+    },
+    {
+      "title": "Gold Rate Today, December 23: Check 24K, 18K, 22K Gold Prices In Mumbai, Hyderabad, Chennai, Bengaluru, Kochi And Other Indian Cities - NDTV Profit",
+      "source": "NDTV Profit",
+      "score": 0.4404
     }
   ]
 }
