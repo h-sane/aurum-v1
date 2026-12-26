@@ -8,8 +8,8 @@
 
 | 💎 Retail (1g) | 🎯 Forecast (1g) | 🏛️ Industry (10g) |
 | :---: | :---: | :---: |
-| **₹11,665** | `₹11,760` | **₹116,650** |
-| 🔺 ₹25 | 🔺 ₹95 | BEARISH 🔴 |
+| **₹11,665** | `₹11,698` | **₹116,650** |
+| ➖ ₹0 | 🔺 ₹33 | BEARISH 🔴 |
 
 </div>
 
@@ -20,9 +20,9 @@
 
 | Timeline | 💎 Price (1g) | 🏛️ Price (10g) | Change (1g) | Status |
 | :--- | :---: | :---: | :---: | :--- |
-| **Yesterday** | ₹11,640 | ₹116,400 | - | Historical |
-| **Today** | **₹11,665** | **₹116,650** | 🔺 ₹25 | **Actual** |
-| **Tomorrow** | `₹11,760` | `₹117,605` | 🔺 ₹95 | *Forecast* |
+| **Yesterday** | ₹11,665 | ₹116,650 | - | Historical |
+| **Today** | **₹11,665** | **₹116,650** | ➖ ₹0 | **Actual** |
+| **Tomorrow** | `₹11,698` | `₹116,983` | 🔺 ₹33 | *Forecast* |
 
 ---
 
@@ -49,17 +49,17 @@
 
 | Indicator | Status | Meter | Interpretation |
 | :--- | :--- | :--- | :--- |
-| **RSI** | **50.38** | `██████████░░░░░░░░░░` | Hold |
+| **RSI** | **29.03** | `█████░░░░░░░░░░░░░░░` | Buy |
 | **Sentiment** | **0.06** | `███████████░░░░░░░░░` | Neutral |
-| **Volatility** | **Stable 🌊** | `------` | Market Energy |
+| **Volatility** | **High ⚡** | `------` | Market Energy |
 
 ---
 
 ### 📰 Sentinel Intelligence
 * **Market Mood:** **RISK-ON (High Demand) 🟢**
-* **BusinessLine:** *"Gold Rate Today December 24: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities - BusinessLine"*
-* **Livemint:** *"Gold, silver prices | AI bubble burst: Where are MCX gold, silver rates in India headed in 2027? Experts' views, targets - Livemint"*
-* **Livemint:** *"Gold, silver prices today 25 December, Friday: 24K, 22K gold rates, 999 silver in Delhi, Mumbai, Kolkata on Christmas - Livemint"*
+* **BusinessLine:** *"Gold Rate Today December 26: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities - BusinessLine"*
+* **The Times of India:** *"Fx reserves dip $1.2bn due to gold price fall - The Times of India"*
+* **Kotak Neo:** *"Gold Rate Today in Solapur (26 Dec 2026) - Kotak Neo"*
 
 ---
-*Last Updated: 2026-12-25 22:15:11 IST*
+*Last Updated: 2026-12-26 21:09:19 IST*
