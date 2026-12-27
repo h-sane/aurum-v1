@@ -8,8 +8,8 @@
 
 | 💎 Retail (1g) | 🎯 Forecast (1g) | 🏛️ Industry (10g) |
 | :---: | :---: | :---: |
-| **₹11,665** | `₹11,698` | **₹116,650** |
-| ➖ ₹0 | 🔺 ₹33 | BEARISH 🔴 |
+| **₹11,665** | `₹11,724` | **₹116,650** |
+| ➖ ₹0 | 🔺 ₹59 | BEARISH 🔴 |
 
 </div>
 
@@ -22,7 +22,7 @@
 | :--- | :---: | :---: | :---: | :--- |
 | **Yesterday** | ₹11,665 | ₹116,650 | - | Historical |
 | **Today** | **₹11,665** | **₹116,650** | ➖ ₹0 | **Actual** |
-| **Tomorrow** | `₹11,698` | `₹116,983` | 🔺 ₹33 | *Forecast* |
+| **Tomorrow** | `₹11,724` | `₹117,247` | 🔺 ₹59 | *Forecast* |
 
 ---
 
@@ -50,16 +50,16 @@
 | Indicator | Status | Meter | Interpretation |
 | :--- | :--- | :--- | :--- |
 | **RSI** | **29.03** | `█████░░░░░░░░░░░░░░░` | Buy |
-| **Sentiment** | **0.06** | `███████████░░░░░░░░░` | Neutral |
+| **Sentiment** | **0.0** | `██████████░░░░░░░░░░` | Neutral |
 | **Volatility** | **High ⚡** | `------` | Market Energy |
 
 ---
 
 ### 📰 Sentinel Intelligence
-* **Market Mood:** **RISK-ON (High Demand) 🟢**
+* **Market Mood:** **NEUTRAL ⚪**
 * **BusinessLine:** *"Gold Rate Today December 26: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities - BusinessLine"*
-* **The Times of India:** *"Fx reserves dip $1.2bn due to gold price fall - The Times of India"*
-* **Kotak Neo:** *"Gold Rate Today in Solapur (26 Dec 2026) - Kotak Neo"*
+* **The Financial Express:** *"What will influence gold prices the most in 2027? The biggest factor to watch - The Financial Express"*
+* **Kotak Neo:** *"Gold Rate Today in Mon, 27 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo"*
 
 ---
-*Last Updated: 2026-12-26 21:09:19 IST*
+*Last Updated: 2026-12-27 21:38:33 IST*
