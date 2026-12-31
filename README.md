@@ -8,8 +8,8 @@
 
 | 💎 Retail (1g) | 🎯 Forecast (1g) | 🏛️ Industry (10g) |
 | :---: | :---: | :---: |
-| **₹11,485** | `₹11,732` | **₹114,850** |
-| 🔻 ₹59 | 🔺 ₹247 | BEARISH 🔴 |
+| **₹11,550** | `₹11,709` | **₹115,500** |
+| 🔺 ₹65 | 🔺 ₹159 | BEARISH 🔴 |
 
 </div>
 
@@ -20,9 +20,9 @@
 
 | Timeline | 💎 Price (1g) | 🏛️ Price (10g) | Change (1g) | Status |
 | :--- | :---: | :---: | :---: | :--- |
-| **Yesterday** | ₹11,544 | ₹115,440 | - | Historical |
-| **Today** | **₹11,485** | **₹114,850** | 🔻 ₹59 | **Actual** |
-| **Tomorrow** | `₹11,732` | `₹117,328` | 🔺 ₹247 | *Forecast* |
+| **Yesterday** | ₹11,485 | ₹114,850 | - | Historical |
+| **Today** | **₹11,550** | **₹115,500** | 🔺 ₹65 | **Actual** |
+| **Tomorrow** | `₹11,709` | `₹117,093` | 🔺 ₹159 | *Forecast* |
 
 ---
 
@@ -32,7 +32,7 @@
 
 * 🔴 **Ceiling:** **₹12,099** (1g)
 * 🟢 **Floor:** **₹11,485** (1g)
-* 📍 **Range:** Price is **0%** of the way to the top.
+* 📍 **Range:** Price is **10%** of the way to the top.
 
 ---
 
@@ -49,15 +49,17 @@
 
 | Indicator | Status | Meter | Interpretation |
 | :--- | :--- | :--- | :--- |
-| **RSI** | **26.47** | `█████░░░░░░░░░░░░░░░` | Buy |
-| **Sentiment** | **0** | `██████████░░░░░░░░░░` | Neutral |
-| **Volatility** | **High ⚡** | `------` | Market Energy |
+| **RSI** | **35.71** | `███████░░░░░░░░░░░░░` | Hold |
+| **Sentiment** | **-0.06** | `████████░░░░░░░░░░░░` | Neutral |
+| **Volatility** | **Stable 🌊** | `------` | Market Energy |
 
 ---
 
 ### 📰 Sentinel Intelligence
-* **Market Mood:** **NEUTRAL**
-* *No significant global drivers detected.*
+* **Market Mood:** **FEAR (Low Demand) 🔴**
+* **BusinessLine:** *"Gold Rate Today December 31: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities - BusinessLine"*
+* **Livemint:** *"Gold rate today Tanishq vs Malabar vs Kalyan vs Joyalukkas December 31, New Year's Eve; check 22K gold cost in your city - Livemint"*
+* **NDTV Profit:** *"Gold And Silver Rate On December 31: Gold, Silver Prices Rally On Last Trading Day Of 2026; Check City-wise 18K, 24K, 22K Gold Prices In Maharashtra, Delhi & More - NDTV Profit"*
 
 ---
-*Last Updated: 2026-12-30 23:01:26 IST*
+*Last Updated: 2026-12-31 22:54:23 IST*

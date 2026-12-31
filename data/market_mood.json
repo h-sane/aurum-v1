@@ -1,6 +1,47 @@
 {
-  "last_updated": "2026-12-30 23:01:25",
-  "sentiment_score": 0,
-  "market_status": "NEUTRAL",
-  "headlines": []
+  "last_updated": "2026-12-31 22:54:23",
+  "sentiment_score": -0.06,
+  "market_status": "FEAR (Low Demand) \ud83d\udd34",
+  "headlines": [
+    {
+      "title": "Gold Rate Today December 31: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities - BusinessLine",
+      "source": "BusinessLine",
+      "score": 0.0
+    },
+    {
+      "title": "Gold rate today Tanishq vs Malabar vs Kalyan vs Joyalukkas December 31, New Year's Eve; check 22K gold cost in your city - Livemint",
+      "source": "Livemint",
+      "score": 0.0
+    },
+    {
+      "title": "Gold And Silver Rate On December 31: Gold, Silver Prices Rally On Last Trading Day Of 2026; Check City-wise 18K, 24K, 22K Gold Prices In Maharashtra, Delhi & More - NDTV Profit",
+      "source": "NDTV Profit",
+      "score": 0.4902
+    },
+    {
+      "title": "Gold, Silver Rate Today Live Updates on December 30, 2026: Gold, silver head for worst annual performance since 2013 as rate hikes weigh on prices - The Times of India",
+      "source": "The Times of India",
+      "score": -0.6249
+    },
+    {
+      "title": "Gold Rate Today, December 31: Gold Loses Its Year-End Shine; Will Prices Fall Further In 2027? Check 18K, 22K And 24K Rates - Jagran Josh",
+      "source": "Jagran Josh",
+      "score": -0.3182
+    },
+    {
+      "title": "Gold rate today, December 31, 2026 in Delhi, Hyderabad, Chennai, Bengaluru at IBJA, Tanishq, Joyalukkas, M - The Economic Times",
+      "source": "The Economic Times",
+      "score": 0.0
+    },
+    {
+      "title": "Gold price in India: Rates on December 30 - FXStreet",
+      "source": "FXStreet",
+      "score": 0.0
+    },
+    {
+      "title": "Gold Price Today in India (December 31): 24K Gold Falls \u20b91.25 Lakh as Bullion Rally Continues \u2013 Check Latest City-Wise Gold Rates Across Delhi, Mumbai, Chennai, Pune, Bangalore, Kerala, Surat & More - The Sunday Guardian",
+      "source": "The Sunday Guardian",
+      "score": 0.0
+    }
+  ]
 }
