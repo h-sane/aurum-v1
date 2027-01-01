@@ -1,22 +1,12 @@
 {
-  "last_updated": "2026-12-31 22:54:23",
-  "sentiment_score": -0.06,
+  "last_updated": "2027-01-01 22:58:12",
+  "sentiment_score": -0.11,
   "market_status": "FEAR (Low Demand) \ud83d\udd34",
   "headlines": [
     {
-      "title": "Gold Rate Today December 31: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities - BusinessLine",
+      "title": "Gold Rate Today January 1: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities - BusinessLine",
       "source": "BusinessLine",
       "score": 0.0
-    },
-    {
-      "title": "Gold rate today Tanishq vs Malabar vs Kalyan vs Joyalukkas December 31, New Year's Eve; check 22K gold cost in your city - Livemint",
-      "source": "Livemint",
-      "score": 0.0
-    },
-    {
-      "title": "Gold And Silver Rate On December 31: Gold, Silver Prices Rally On Last Trading Day Of 2026; Check City-wise 18K, 24K, 22K Gold Prices In Maharashtra, Delhi & More - NDTV Profit",
-      "source": "NDTV Profit",
-      "score": 0.4902
     },
     {
       "title": "Gold, Silver Rate Today Live Updates on December 30, 2026: Gold, silver head for worst annual performance since 2013 as rate hikes weigh on prices - The Times of India",
@@ -24,24 +14,34 @@
       "score": -0.6249
     },
     {
-      "title": "Gold Rate Today, December 31: Gold Loses Its Year-End Shine; Will Prices Fall Further In 2027? Check 18K, 22K And 24K Rates - Jagran Josh",
-      "source": "Jagran Josh",
-      "score": -0.3182
-    },
-    {
-      "title": "Gold rate today, December 31, 2026 in Delhi, Hyderabad, Chennai, Bengaluru at IBJA, Tanishq, Joyalukkas, M - The Economic Times",
+      "title": "Gold rate today (January 1, 2027): Check 24k, 22k, 20k and 18k gold jewellery prices from IBJA, Malabar Go - The Economic Times",
       "source": "The Economic Times",
       "score": 0.0
     },
     {
-      "title": "Gold price in India: Rates on December 30 - FXStreet",
-      "source": "FXStreet",
+      "title": "Gold price in India vs global markets: Why Indian investors lost less | Explained - Livemint",
+      "source": "Livemint",
+      "score": -0.3182
+    },
+    {
+      "title": "Gold price dip spurs buying in India and China - Mining.com",
+      "source": "Mining.com",
       "score": 0.0
     },
     {
-      "title": "Gold Price Today in India (December 31): 24K Gold Falls \u20b91.25 Lakh as Bullion Rally Continues \u2013 Check Latest City-Wise Gold Rates Across Delhi, Mumbai, Chennai, Pune, Bangalore, Kerala, Surat & More - The Sunday Guardian",
-      "source": "The Sunday Guardian",
+      "title": "Gold Rate Today December 29: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities - BusinessLine",
+      "source": "BusinessLine",
       "score": 0.0
+    },
+    {
+      "title": "Gold rates today, Dec 30, 2026: 24K at \u20b912,529 per gram, 22K at \u20b911,485 per gram, check city wise gold prices - Upstox",
+      "source": "Upstox",
+      "score": 0.4767
+    },
+    {
+      "title": "Gold, silver end 2026 with deep losses; prices open flat in India on New Year\u2019s Day - The Financial Express",
+      "source": "The Financial Express",
+      "score": -0.4019
     }
   ]
 }

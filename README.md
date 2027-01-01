@@ -8,8 +8,8 @@
 
 | 💎 Retail (1g) | 🎯 Forecast (1g) | 🏛️ Industry (10g) |
 | :---: | :---: | :---: |
-| **₹11,550** | `₹11,709` | **₹115,500** |
-| 🔺 ₹65 | 🔺 ₹159 | BEARISH 🔴 |
+| **₹11,535** | `₹11,618` | **₹115,350** |
+| 🔻 ₹15 | 🔺 ₹83 | BEARISH 🔴 |
 
 </div>
 
@@ -20,9 +20,9 @@
 
 | Timeline | 💎 Price (1g) | 🏛️ Price (10g) | Change (1g) | Status |
 | :--- | :---: | :---: | :---: | :--- |
-| **Yesterday** | ₹11,485 | ₹114,850 | - | Historical |
-| **Today** | **₹11,550** | **₹115,500** | 🔺 ₹65 | **Actual** |
-| **Tomorrow** | `₹11,709` | `₹117,093` | 🔺 ₹159 | *Forecast* |
+| **Yesterday** | ₹11,550 | ₹115,500 | - | Historical |
+| **Today** | **₹11,535** | **₹115,350** | 🔻 ₹15 | **Actual** |
+| **Tomorrow** | `₹11,618` | `₹116,189` | 🔺 ₹83 | *Forecast* |
 
 ---
 
@@ -32,7 +32,7 @@
 
 * 🔴 **Ceiling:** **₹12,099** (1g)
 * 🟢 **Floor:** **₹11,485** (1g)
-* 📍 **Range:** Price is **10%** of the way to the top.
+* 📍 **Range:** Price is **8%** of the way to the top.
 
 ---
 
@@ -49,17 +49,17 @@
 
 | Indicator | Status | Meter | Interpretation |
 | :--- | :--- | :--- | :--- |
-| **RSI** | **35.71** | `███████░░░░░░░░░░░░░` | Hold |
-| **Sentiment** | **-0.06** | `████████░░░░░░░░░░░░` | Neutral |
+| **RSI** | **35.4** | `███████░░░░░░░░░░░░░` | Hold |
+| **Sentiment** | **-0.11** | `███████░░░░░░░░░░░░░` | Fear |
 | **Volatility** | **Stable 🌊** | `------` | Market Energy |
 
 ---
 
 ### 📰 Sentinel Intelligence
 * **Market Mood:** **FEAR (Low Demand) 🔴**
-* **BusinessLine:** *"Gold Rate Today December 31: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities - BusinessLine"*
-* **Livemint:** *"Gold rate today Tanishq vs Malabar vs Kalyan vs Joyalukkas December 31, New Year's Eve; check 22K gold cost in your city - Livemint"*
-* **NDTV Profit:** *"Gold And Silver Rate On December 31: Gold, Silver Prices Rally On Last Trading Day Of 2026; Check City-wise 18K, 24K, 22K Gold Prices In Maharashtra, Delhi & More - NDTV Profit"*
+* **BusinessLine:** *"Gold Rate Today January 1: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities - BusinessLine"*
+* **The Times of India:** *"Gold, Silver Rate Today Live Updates on December 30, 2026: Gold, silver head for worst annual performance since 2013 as rate hikes weigh on prices - The Times of India"*
+* **The Economic Times:** *"Gold rate today (January 1, 2027): Check 24k, 22k, 20k and 18k gold jewellery prices from IBJA, Malabar Go - The Economic Times"*
 
 ---
-*Last Updated: 2026-12-31 22:54:23 IST*
+*Last Updated: 2027-01-01 22:58:13 IST*
